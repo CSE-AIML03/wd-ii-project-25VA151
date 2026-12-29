@@ -1,5 +1,5 @@
 class Product {
-    constructor(productId, productName, pric) {
+    constructor(productId, producName, price) {
         this.productId = productId;
         this.productName = productName;
         this.price = price;
