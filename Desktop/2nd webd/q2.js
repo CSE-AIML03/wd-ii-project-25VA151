@@ -35,7 +35,7 @@ BankAccount.bankInfo();
 
 console.log("\n--- Account 1 ---");
 
-let account1 = new BankAccount(101, "Yash", 10000);
+let account1 = new BankAccount(101, "Yash", 90000);
 account1.displayBalance();
 account1.deposit(20005);
 account1.withdraw(30005);
