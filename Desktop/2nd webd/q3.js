@@ -26,7 +26,7 @@ class Product {
             console.log(p2.productName + " has the higher price.");
         } 
         else {
-            console.log("Both product have the same prices.");
+            console.log("Boths product have the same prices.");
         }
     }
 }
