@@ -38,7 +38,7 @@ console.log("\n--- Account 1 ---");
 let account1 = new BankAccount(101, "Yash", 10000);
 account1.displayBalance();
 account1.deposit(20005);
-account1.withdraw(3000);
+account1.withdraw(30005);
 account1.displayBalance();
 console.log("\n--- Account 2 ---");
 let account2 = new BankAccount(102, "Rahul", 5000);
