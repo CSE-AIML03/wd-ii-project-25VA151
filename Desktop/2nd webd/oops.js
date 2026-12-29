@@ -5,4 +5,4 @@ class student
         console.log("Hello Student");
     }
 }
-let s1=new student();
+let s1=new students();
