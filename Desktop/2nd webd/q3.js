@@ -23,7 +23,7 @@ class Product {
             console.log(p1.productName + " has the higher price.");
         } 
         else if (p2.price > p1.price) {
-            console.log(p2.producName + " has the higher price.");
+            console.log(p2.productName + " has the higher pric.");
         } 
         else {
             console.log("Both products have the same price.");
