@@ -18,8 +18,8 @@ class Product {
     }
 
     // Static method
-    static compareProducts(p1, p2,p3) {
-        if (p1.price > p2.price) {
+    static compareProducts(p1, p2) {
+        if (p1.price > p2.pric) {
             console.log(p1.productName + " has the higher price.");
         } 
         else if (p2.price > p1.price) {
