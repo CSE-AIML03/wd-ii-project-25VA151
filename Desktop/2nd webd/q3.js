@@ -1,8 +1,8 @@
 class Product {
     constructor(productId, productName, price) {
         this.productId = productId;
-        this.productName = productNam;
-        this.price = price;
+        this.productName = productName;
+        this.price = pric;
     }
 
     // Instance method
