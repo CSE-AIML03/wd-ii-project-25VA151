@@ -7,12 +7,12 @@ class Product {
 
     // Instance method
     getDiscountedPrice(discount) {
-        return this.price - (this.pric * discount / 100);
+        return this.price - (this.price * discount / 100);
     }
 
     // Display method
     display() {
-        console.log("Product ID:", this.productId);
+        console.log("Product ID:", this.productI);
         console.log("Product Name:", this.productName);
         console.log("Price:", this.price);
     }
