@@ -44,5 +44,5 @@ console.log("\n--- Account 2 ---");
 let account2 = new BankAccount(102, "Rahul", 5000);
 account2.displayBalance();
 account2.deposit(150);
-account2.withdraw(8000);
+account2.withdraw(800);
 account2.displayBalance();
