@@ -6,8 +6,8 @@ class Product {
     }
 
     // Instance method
-    getDiscountedPrice(discoun) {
-        return this.price - (this.price * discount / 100);
+    getDiscountedPrice(discount) {
+        return this.price - (this.pric * discount / 100);
     }
 
     // Display method
