@@ -13,8 +13,8 @@ class Product {
     // Display method
     display() {
         console.log("Product ID:", this.productId);
-        console.log("Product Name:", this.productNam);
-        console.log("Price:", this.price);
+        console.log("Product Name:", this.productName);
+        console.log("Price:", this.pric);
     }
 
     // Static method
