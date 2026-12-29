@@ -14,11 +14,11 @@ class Product {
     display() {
         console.log("Product ID:", this.productId);
         console.log("Product Name:", this.productName);
-        console.log("Price:", this.pric);
+        console.log("Price:", this.price);
     }
 
     // Static method
-    static compareProducts(p1, p2) {
+    static compareProducts(p1, p2,p3) {
         if (p1.price > p2.price) {
             console.log(p1.productName + " has the higher price.");
         } 
