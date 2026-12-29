@@ -11,7 +11,7 @@ class student{
         console.log("Name",this.name);
         console.log("Marks",this.marks)
         if(this.marks>=50){
-            console.log("result:pass")
+            console.log("result:passes")
         }
         else{
             console.log("result:fails")
