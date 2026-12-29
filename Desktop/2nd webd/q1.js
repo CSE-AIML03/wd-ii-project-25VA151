@@ -11,14 +11,14 @@ class student{
         console.log("Name",this.name);
         console.log("Marks",this.marks)
         if(this.marks>=50){
-            console.log("result:passes")
+            console.log("result:pass")
         }
         else{
             console.log("result:fail")
         }
     }
             static totalstudent(){
-                console.log(this.rollNo,this.name,this.marks);
+                console.log(this.rollNo,this.name,this.mark);
                 console.log("Total students:",student.count);
             }
 }
