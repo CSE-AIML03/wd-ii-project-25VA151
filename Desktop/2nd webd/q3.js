@@ -2,11 +2,11 @@ class Product {
     constructor(productId, productName, price) {
         this.productId = productId;
         this.productName = productName;
-        this.price = pric;
+        this.price = price;
     }
 
     // Instance method
-    getDiscountedPrice(discount) {
+    getDiscountedPrice(discoun) {
         return this.price - (this.price * discount / 100);
     }
 
