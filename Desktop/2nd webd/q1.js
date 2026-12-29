@@ -14,7 +14,7 @@ class student{
             console.log("result:pass")
         }
         else{
-            console.log("result:fail")
+            console.log("result:fails")
         }
     }
             static totalstudents(){
