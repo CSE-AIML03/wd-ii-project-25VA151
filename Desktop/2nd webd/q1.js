@@ -22,6 +22,6 @@ class student{
                 console.log("Total students:",student.count);
             }
 }
-let s1=new student(1,"Yashdeep",90);
+let s1=new student(1,"Yashdeep",91);
 s1.displayResult();
 student.totalstudents
