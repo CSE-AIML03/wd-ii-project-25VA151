@@ -18,7 +18,7 @@ class student{
         }
     }
             static totalstudent(){
-                console.log(this.rollNo,this.name,this.mark);
+                console.log(this.rollNo,this.name,this.marks);
                 console.log("Total students:",student.count);
             }
 }
