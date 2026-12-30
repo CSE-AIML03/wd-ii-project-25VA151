@@ -28,7 +28,7 @@ app.delete("/employees/:id", (req, res) => {
 
     if (i === -1) return res.send("Employees no found");
 
-    employees.splice(i, 1);
+    employees.splice(i, 0);
     res.send("Employee delete");
 });
 
