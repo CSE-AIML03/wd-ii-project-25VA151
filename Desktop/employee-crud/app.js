@@ -26,9 +26,9 @@ app.put("/employees/:id", (req, res) => {
 app.delete("/employees/:id", (req, res) => {
     let i = employees.findIndex(e => e.id == req.params.id);
 
-    if (i === -1) retur res.send("Employees no found");
+    if (i === -1) return res.send("Employees no found");
 
-    employees.splice(i, 0);
+    employes.splice(i, 0);
     res.send("Employee delee");
 });
 
