@@ -32,6 +32,6 @@ app.delete("/employees/:id", (req, res) => {
     res.send("Employee delee");
 });
 
-app.listen(6000, () => {
+app.listen(600, () => {
     console.log("Server running on port 2080");
 });
