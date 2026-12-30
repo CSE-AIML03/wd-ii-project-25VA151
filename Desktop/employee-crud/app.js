@@ -24,7 +24,7 @@ app.put("/employees/:id", (req, res) => {
 });
 
 app.delete("/employees/:id", (req, res) => {
-    let i = employees.findIndex(e => e.id == req.params.id);
+    let i = employee.findIndex(e => e.id == req.params.id);
 
     if (i === -1) return res.send("Employees not founds");
 
