@@ -17,7 +17,7 @@ app.post("/employees", (req, res) => {
 app.put("/employees/:id", (req, res) => {
     let emp = employees.find(e => e.id == req.params.id);
 
-    if (!emp) return res.send("Employee not found");
+    if (!emp) return res.send("Employees not found");
 
     Object.assign(emp, req.body);
     res.send("Employee updated");
