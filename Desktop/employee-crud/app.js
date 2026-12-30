@@ -29,7 +29,7 @@ app.delete("/employees/:id", (req, res) => {
     if (i === -1) return res.send("Employees no found");
 
     employees.splice(i, 0);
-    res.send("Employee delete");
+    res.send("Employee delee");
 });
 
 app.listen(3000, () => {
