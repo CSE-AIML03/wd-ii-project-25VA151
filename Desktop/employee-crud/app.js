@@ -29,9 +29,9 @@ app.delete("/employees/:id", (req, res) => {
     if (i === -1) return res.send("Employees no found");
 
     employes.splice(i, 0);
-    res.send("Employee delee");
+    res.send("Employee delete");
 });
 
-app.listen(6009, () => {
+app.listen(6010, () => {
     console.log("Server running on port 2080");
 });
